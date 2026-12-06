@@ -1,0 +1,19 @@
+# Média fica no Drive, não no repositório
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.tiff
+*.psd
+
+# Temporários de montagem
+*.tmp
+.DS_Store
