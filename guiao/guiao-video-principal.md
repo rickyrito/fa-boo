@@ -41,7 +41,7 @@ A Tsuki interrompe sempre no momento errado e concorda com tudo o que o LazyJ di
 
 **Imagem:** foto dela com 7 anos; a seguir, um consultório e uma farmácia desenhados de forma simples.
 
-**LazyJ:** «Com sete anos, levaram-na ao médico. E foi ela que explicou ao médico a doença que o pai tinha tido. Com o nome completo. \[confirmar nome da doença\]»
+**LazyJ:** «Com sete anos, levaram-na ao médico. E foi ela que explicou ao médico a doença que o pai tinha tido. Com o nome completo. Endocardite.»
 
 **Tsuki:** «Com sete anos?!»
 
@@ -54,6 +54,23 @@ A Tsuki interrompe sempre no momento errado e concorda com tudo o que o LazyJ di
 **LazyJ:** «Tsuki. Ainda não é a tua vez.»
 
 **Som:** piano simples, caixinha de música; um "ding" de farmácia quando entra a imagem do balcão.
+
+**Plano de imagem** — tempos reais do áudio já gravado (48,4 s). A montagem está feita e alinhada com estes tempos; falta encaixar as fotos nas fichas e sobrepor o som.
+
+| Tempo | Quem fala | O que está no ecrã |
+| --- | --- | --- |
+| 0:00–0:08 | LazyJ | Ficha «Os oito anos sem mim» — fotos de 2008 a 2016 |
+| 0:08–0:14 | LazyJ | Ficha «A criatura pequena, sem pelo» — fotos de bebé |
+| 0:14–0:19 | LazyJ | Sem ficha: só os dois animais, ele a mudar de pose |
+| 0:19–0:25 | LazyJ | Ficha «Levaram-na ao médico» — a Boo aos 7 anos |
+| 0:25–0:27 | LazyJ | Cartão a toda a largura: ENDOCARDITE |
+| 0:27–0:28 | Tsuki | A Tsuki acende, o LazyJ escurece |
+| 0:28–0:38 | LazyJ | Ficha «E repetiu tudo à farmacêutica» |
+| 0:38–0:42 | LazyJ | Ficha «Zero gramas de comida» — tigela vazia |
+| 0:42–0:45 | Tsuki | A Tsuki acende |
+| 0:45–0:48 | LazyJ | Remate, ecrã limpo, sem ficha |
+
+Quem fala está iluminado e respira ao ritmo da voz; o outro escurece e fica quieto. As poses mudam a cada bloco de fala, para ninguém congelar durante a narração longa.
 
 ### Ato 2 — 2017: a minha chegada (1:10–1:45)
 
@@ -198,7 +215,7 @@ Se aparecer algum vídeo antigo com a voz dela em criança, vale a pena guardar:
 ### Até ao dia
 
 - [ ] Validar e cortar as falas deste guião
-- [ ] Confirmar o nome da doença para a fala do Ato 1
+- [ ] Regravar a última fala do Ato 1: a voz diz «Psuki» em vez de «Tsuki»
 - [ ] Gravar as vozes em família
 - [ ] Reunir as fotos por ato na pasta do Drive
 - [ ] Tirar a foto nova dos três
