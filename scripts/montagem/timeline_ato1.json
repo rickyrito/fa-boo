@@ -1,0 +1,23 @@
+{
+ "duration": 48.414,
+ "fonte": "transcrição Scriptivox + blocos medidos no WAV",
+ "segments": [
+  {"start": 0.02,  "end": 26.64, "speaker": "lazyj"},
+  {"start": 26.94, "end": 27.86, "speaker": "tsuki"},
+  {"start": 28.14, "end": 41.94, "speaker": "lazyj"},
+  {"start": 42.04, "end": 45.06, "speaker": "tsuki"},
+  {"start": 45.62, "end": 47.90, "speaker": "lazyj"}
+ ],
+ "falas": [
+  {"t": 0.0,  "quem": "LazyJ", "texto": "Antes de mim, esta casa já tinha oito anos de história. Oito. Não vou perder tempo com isso."},
+  {"t": 8.5,  "quem": "LazyJ", "texto": "Havia uma criatura pequena, sem pelo, que gritava. Chamavam-lhe Sarah. Hoje chamam-lhe Boo."},
+  {"t": 14.0, "quem": "LazyJ", "texto": "Dos anos sem mim só me contaram uma história. Esta tive de admitir."},
+  {"t": 19.0, "quem": "LazyJ", "texto": "Com sete anos, levaram-na ao médico. E foi ela que explicou ao médico a doença que o pai tinha tido. Com o nome completo."},
+  {"t": 25.0, "quem": "LazyJ", "texto": "Endocardite."},
+  {"t": 26.9, "quem": "Tsuki", "texto": "Com sete anos?!"},
+  {"t": 28.1, "quem": "LazyJ", "texto": "Com sete anos. E depois repetiu tudo à farmacêutica, que ficou a olhar para ela como quem não acredita no que está a ouvir."},
+  {"t": 38.3, "quem": "LazyJ", "texto": "Sete anos. Já explicava doenças a adultos. Mas dar comida a um gato — isso nunca aprendeu."},
+  {"t": 42.0, "quem": "Tsuki", "texto": "Eu não estava! Eu só cheguei em 2023."},
+  {"t": 45.6, "quem": "LazyJ", "texto": "Tsuki, ainda não é a tua vez."}
+ ]
+}
